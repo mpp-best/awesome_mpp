@@ -1,5 +1,7 @@
 # 🤖 Awesome MPP / x402 — Machine Payments Ecosystem
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 > A curated, auto-updated list of open-source projects, SDKs, and tools for **AI agent payments**, the **x402 protocol**, **USDC micropayments**, **MCP server payments**, and **agentic commerce**.
 
 ### 🔎 Browse the full directory → **[mpp.best](https://mpp.best)**
