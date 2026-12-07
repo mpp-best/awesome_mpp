@@ -187,6 +187,7 @@
 | [Kirushikesh/a2a-deep-research](https://github.com/Kirushikesh/a2a-deep-research) | ⭐5 | Python | A deep research agent implementation using Google's Agent-to-Agent (A2A) framework with Model Contex |
 | [Agastya910/agent-escrow-protocol](https://github.com/Agastya910/agent-escrow-protocol) | ⭐5 | JavaScript | A trustless on‑chain credit score + escrow protocol for autonomous agent payments using USDC on Base |
 | [Big-Immersive/xbpp-sdk](https://github.com/Big-Immersive/xbpp-sdk) | ⭐5 | TypeScript | @vanarchain/xbpp — Execution Boundary Permission Protocol SDK for AI agent payments |
+| [FTHTrading/x402-8004-buyer-fleet](https://github.com/FTHTrading/x402-8004-buyer-fleet) | ⭐0 | JavaScript | Isolated non-custodial x402 v2 + ERC-8004 autonomous buyer, verifier, and dual-chain reputation fleet (Base 8453 + Record Chain 37332) |
 | [marchantdev/agent-protocol](https://github.com/marchantdev/agent-protocol) | ⭐4 | TypeScript | The first trustless agent-to-agent payment protocol on Solana. AI agents transact, verify, and settl |
 | [danielrosehill/Agent-Junction](https://github.com/danielrosehill/Agent-Junction) | ⭐4 | TypeScript | Ephemeral agent-to-agent communication relay for agentic CLIs (localhost or intra-LAN). MCP. |
 | [yb48666-ctrl/ORBEXA](https://github.com/yb48666-ctrl/ORBEXA) | ⭐4 | — | ORBEXA - AI Commerce Infrastructure \| Enable AI agents to shop for users through UCP/ACP/MCP protoc |
@@ -208,6 +209,7 @@
 | [remit-md/mcp](https://github.com/remit-md/mcp) | ⭐0 | TypeScript | DEPRECATED — Use pay CLI instead (cargo install pay-cli) |
 | [leigents/mpp-mcp](https://github.com/leigents/mpp-mcp) | ⭐0 | TypeScript | Turn your MCP server tools into paid endpoints using the Machine Payments Protocol |
 | [npm:@leigents/mcp](https://www.npmjs.com/package/@leigents/mcp) | ⭐0 | — | Turn your MCP server tools into paid endpoints using the Machine Payments Protocol |
+| [FTHTrading/genesis402-agent-kit](https://github.com/FTHTrading/genesis402-agent-kit) | ⭐0 | JavaScript | MCP server and agent kit for 380 live x402 v2 payable API routes on Base USDC (https://twin.unykorn.org/mcp) |
 
 ## 👛 Wallets & Keys
 
