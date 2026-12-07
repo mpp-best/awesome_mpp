@@ -1,5 +1,7 @@
 # 🤖 Awesome MPP / x402 — Machine Payments Ecosystem
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 > A curated, auto-updated list of open-source projects, SDKs, and tools for **AI agent payments**, the **x402 protocol**, **USDC micropayments**, **MCP server payments**, and **agentic commerce**.
 
 ### 🔎 Browse the full directory → **[mpp.best](https://mpp.best)**
@@ -208,6 +210,7 @@
 | [remit-md/mcp](https://github.com/remit-md/mcp) | ⭐0 | TypeScript | DEPRECATED — Use pay CLI instead (cargo install pay-cli) |
 | [leigents/mpp-mcp](https://github.com/leigents/mpp-mcp) | ⭐0 | TypeScript | Turn your MCP server tools into paid endpoints using the Machine Payments Protocol |
 | [npm:@leigents/mcp](https://www.npmjs.com/package/@leigents/mcp) | ⭐0 | — | Turn your MCP server tools into paid endpoints using the Machine Payments Protocol |
+| [zambodotdev/zambo-mcp](https://github.com/zambodotdev/zambo-mcp) | ⭐0 | — | Remote MCP execution layer (153 tools) with x402 USDC micropayments, $0.99 Day Pass via `zambo_pay` on Base |
 
 ## 👛 Wallets & Keys
 
