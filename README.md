@@ -208,6 +208,7 @@
 | [remit-md/mcp](https://github.com/remit-md/mcp) | ⭐0 | TypeScript | DEPRECATED — Use pay CLI instead (cargo install pay-cli) |
 | [leigents/mpp-mcp](https://github.com/leigents/mpp-mcp) | ⭐0 | TypeScript | Turn your MCP server tools into paid endpoints using the Machine Payments Protocol |
 | [npm:@leigents/mcp](https://www.npmjs.com/package/@leigents/mcp) | ⭐0 | — | Turn your MCP server tools into paid endpoints using the Machine Payments Protocol |
+| [x402.fored.id (OLEG Verification MCP)](https://x402.fored.id) | — | JavaScript | Stateless Streamable HTTP MCP & x402 v2 Base USDC APIs for DNS/TLS ($0.05) and GitHub supply-chain ($0.10) audits |
 
 ## 👛 Wallets & Keys
 
