@@ -20,7 +20,7 @@
 ## 📋 Contents
 - [🔌 x402 Protocol](#x402-protocol) (1159)
 - [🤖 AI Agent Payments](#ai-agent-payments) (157)
-- [🧩 MCP Payments](#mcp-payments) (3)
+- [🧩 MCP Payments](#mcp-payments) (4)
 - [👛 Wallets & Keys](#wallets-keys) (8)
 - [💵 USDC & Stablecoins](#usdc-stablecoins) (13)
 - [💳 Payments & Infrastructure](#payments-infrastructure) (42)
@@ -208,6 +208,7 @@
 | [remit-md/mcp](https://github.com/remit-md/mcp) | ⭐0 | TypeScript | DEPRECATED — Use pay CLI instead (cargo install pay-cli) |
 | [leigents/mpp-mcp](https://github.com/leigents/mpp-mcp) | ⭐0 | TypeScript | Turn your MCP server tools into paid endpoints using the Machine Payments Protocol |
 | [npm:@leigents/mcp](https://www.npmjs.com/package/@leigents/mcp) | ⭐0 | — | Turn your MCP server tools into paid endpoints using the Machine Payments Protocol |
+| [satohubai/sato-agent](https://github.com/satohubai/sato-agent) | ⭐3 | JavaScript | Local MCP server and CLI for agents to discover x402 APIs and pay for calls within owner-set limits. |
 
 ## 👛 Wallets & Keys
 
